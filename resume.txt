@@ -1,0 +1,4 @@
+I am a Computer Science student.
+I know Python, Java, HTML, CSS and SQL.
+I have knowledge of Git and GitHub.
+I am interested in software development.
